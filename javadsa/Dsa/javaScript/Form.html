@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function validate() { 
+            var exp=/^[a-zA-Z]+$/;
+            var uname=document.myform.username.value;
+            var pswd=document.myform.password.value;
+            var rsult=exp.test(uname);
+            var rsult1=exp.test(pswd);
+            if(result){
+                alert("success full validation");
+            }
+            else{
+                alert("error full validation");
+                document.myform.email.focus();
+                return false;   
+            }
+
+        }
+    </script>
+    <h3>User Registration</h3>
+    <form name="myform" action="" onsubmit="return validate()">
+        <head>Login Form</head>
+        <label>Username:</label> <input type="text" name="username">
+        <label>Password:</label> <input type="passwrod" name="password">
+        <br>
+        <br>
+        <br>
+        <input type="submit" name="register">
+    </form>
+</body>
+</html>

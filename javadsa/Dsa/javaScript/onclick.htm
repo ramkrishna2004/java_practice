@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function calculate(a){
+            var x=parseInt(document.calcform.num1.value);
+            var y=parseInt(document.calcform.num2.value);
+            var z=document.calcform.result;
+
+            if(a.vaule=="Add"){
+                z.value=x+y;
+                
+            }
+            else if(a.value=="Substraction"){
+                z.value=x-y;
+            }
+            else if(a.value == "Multiplication"){
+                z.value=x*y;
+            }
+            else if(a.value =="Division"){
+                z.value=x/y;
+            }
+             
+
+        }
+    </script>
+</head>
+<body>
+    <form name="calcform">
+        Number1:<input type="text" name="num1">
+        Number2:<input type="text" name="num2">
+        Result:<input type="text" name="num3">
+        <input type="button" name="Add" onclick="calculte(this)">
+        <input type="button" name="Substraction" onclick="calculte(this)">
+        <input type="button" name="Multiplication" onclick="calculte(this)">
+        <input type="button" name="Division" onclick="calculte(this)">
+        <input type="button" name="Modulo" onclick="calculte(this)">
+
+     </form>
+</body>
+</html>

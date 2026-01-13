@@ -1,0 +1,14 @@
+>Compilation : First the source code we written compiled by
+ java compiler (.javac) into bytecode .
+
+> Classloaing : classLoader loads the classess into memory
+               -identifies entry point i.e, class containing main metod
+
+>Bytecode Verification: ByteCode Verifier checks byte code for security and correctness
+
+>Execution:
+   -Object Creation:
+      > After Creating object for specific class -eg: Ram obj= new Ram();
+        -Here Memory is allocated on heap for te Ram object
+        - Reference variable obj stored in stack  , pointing memory location of the Ram
+        

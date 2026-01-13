@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>handle Onchange Event</title>
+    <script>
+        function handleOnChangeEvent(x)
+        {
+            document.body.style.backgroundImage = "url(" + x + ")";
+            window.location=x;
+
+        }
+
+    </script>
+</head>
+<body>
+    <select onchange="handleOnChangeEvent(this.value)">
+        <option value="">Select a colour</option>7
+        <option value="uday.jpg">image</option>
+        <option value="hello.png">image2</option>
+        <option value="https://google.com">google</option>
+        <option value="orange">orange</option>
+        <option value="black">black</option>
+    </select>
+
+</body>
+</html>

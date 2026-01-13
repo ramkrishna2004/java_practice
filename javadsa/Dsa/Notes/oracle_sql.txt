@@ -1,0 +1,9 @@
+>Connect sys as sysdba;
+>Connnect system
+ :enter passowrd
+>create user user_name identified by password;
+>grant all privileges to user_name;
+>connect user_name/password;
+>create table tablename (column1 datatype(size),column2 datatype(size) , ..,cloumn_m datatype(size));
+
+-a quick Reference: https://medium.com/@joseph_stuart/essential-oracle-sql-cheat-sheet-a-developers-quick-reference-for-efficient-database-management-3ce614660973#:~:text=SQL%20Commands%20Cheat%20Sheet.%20Command:%20Create
